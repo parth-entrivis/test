@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+xlyour_contacts_department.access_contacts_department,access_contacts_department,xlyour_contacts_department.model_contacts_department,base.group_user,1,1,1,1
